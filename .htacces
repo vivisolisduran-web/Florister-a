@@ -1,0 +1,19 @@
+#---------------------------
+#CONFIGURACION DE ERRORES Y REDIRECCIONES
+#----------------------------
+
+# 1.vamos a indicar cual es la pagina de error 404
+# cuando algun servidor encuentre un error (no encuetro un archivo), mostrar/404.html
+
+#MOSTRAR ESTA PAGINA CUANDO PASA EL ERROR 404
+ErrorDocument 404/404.html
+
+
+#2. Redirección 301 (De una URK vieja a una URL nueva)
+#Sintaxis: Redirect 301 /pagina_vieja.htmal/pagina_nueva.html
+
+#REDIRECCIÓN PERMANENTE 301
+Redirect 301 /quienes_somos.html /nosotrosa.html
+Redirect 301 /contactenos.html /contacto.html
+
+#-----------------------------
